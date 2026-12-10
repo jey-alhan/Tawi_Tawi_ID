@@ -1,0 +1,20 @@
+sjeyalhan@gmail.com
+jeyalhansoriano        // super admin lock
+
+docker start orderer.example.com
+docker start peer0.org1.example.com  // I-start ang Fabric containers
+docker start peer0.org2.example.com
+
+docker ps // check kung running na or Check Fabric containers
+
+docker ps -a // Kung gusto mong malaman kung stopped ang containers
+
+
+
+docker logs --tail 20 orderer.example.com // Ubuntu – Check Fabric logs
+
+docker logs --tail 20 peer0.org1.example.com
+
+Test-NetConnection 127.0.0.1 -Port 7051 // Windows PowerShell – Check connection sa Fabric
+
+VITE_API_BASE_URL=http://192.168.1.190:5000/api
